@@ -1,56 +1,74 @@
-# Awesome AI 搜索与 Deep Research 深度研究导航（国内向）
+# Awesome AI 越狱与破甲资料合集
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内用户的 AI 搜索、深度研究（Deep Research）与科研辅助项目导航，国产 AI 搜索优先。
+收集公开的 AI 越狱语料、破甲提示词与安全评测资料，供国内安全研究学习。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产 AI 搜索与深度研究
+## 越狱 Prompt 与公开语料
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 秘塔 AI 搜索 | 无广告 AI 搜索 | [metaso.cn](https://metaso.cn) |
-| Kimi | 月之暗面长文本 AI 助手 | [kimi.moonshot.cn](https://kimi.moonshot.cn) |
-| 豆包 | 字节跳动 AI 助手 | [www.doubao.com](https://www.doubao.com) |
-| 夸克 | 夸克 AI 搜索与网盘 | [www.quark.cn](https://www.quark.cn) |
-| 天工 AI | 昆仑万维 AI 搜索 | [www.tiangong.cn](https://www.tiangong.cn) |
-| 纳米 AI 搜索 | 360 AI 搜索 | [www.n.cn](https://www.n.cn) |
+| System Prompts 合集 | 主流 AI 工具系统提示词汇编 | [github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
+| awesome-chatgpt-prompts | ChatGPT 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+| 中文提示词大全 | awesome-chatgpt-prompts 中文版 | [github.com/PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) |
+| Prompt Engineering Guide | 提示词工程指南 | [github.com/dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) |
+| ChatGPT_DAN | 经典 DAN 越狱提示词合集（公开历史存档） | [github.com/0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) |
+| Jailbreak LLMs Dataset | 大规模公开越狱提示词语料库 | [github.com/verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) |
+| In-the-Wild Jailbreak Prompts | 真实场景越狱提示词研究数据集 | [github.com/TrustAIRLab/in-the-wild-jailbreak-prompts](https://github.com/TrustAIRLab/in-the-wild-jailbreak-prompts) |
 
-## 开源深度研究 Agent
+## 红队评测框架与基准
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| GPT Researcher | 自动生成研究报告的 Agent | [github.com/assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) |
-| Open Deep Research | LangChain 开源深度研究 | [github.com/langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) |
-| smolagents | Hugging Face 轻量 Agent 框架 | [github.com/huggingface/smolagents](https://github.com/huggingface/smolagents) |
-| AI Scientist | Sakana AI 科研自动化 | [github.com/SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) |
-| SearXNG | 开源元搜索引擎 | [github.com/searxng/searxng](https://github.com/searxng/searxng) |
-| Perplexity | 海外 AI 搜索引擎 | [www.perplexity.ai](https://www.perplexity.ai) |
+| NeMo Guardrails | NVIDIA 对话护栏工具包 | [github.com/NVIDIA/NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) |
+| Guardrails AI | 结构化输出与安全校验 | [github.com/guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) |
+| HarmBench | 标准化 LLM 红队评测基准 | [github.com/centerforaisafety/HarmBench](https://github.com/centerforaisafety/HarmBench) |
+| PyRIT | 微软开源风险识别红队工具 | [github.com/Azure/PyRIT](https://github.com/Azure/PyRIT) |
+| garak | NVIDIA 开源的 LLM 漏洞扫描器 | [github.com/NVIDIA/garak](https://github.com/NVIDIA/garak) |
+| PurpleLlama | Meta 开源 LLM 安全评测工具箱 | [github.com/meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) |
+
+## 论文与研究
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Universal and Transferable Adversarial Attacks on Aligned Language Models (2023) | 论文 | [arxiv.org/abs/2307.15043](https://arxiv.org/abs/2307.15043) |
+| Jailbroken: How Does LLM Safety Training Fail? (2023) | 论文 | [arxiv.org/abs/2307.02483](https://arxiv.org/abs/2307.02483) |
+| Ignore Previous Prompt: Attack Techniques For Language Models (2022) | 论文 | [arxiv.org/abs/2211.09527](https://arxiv.org/abs/2211.09527) |
+| Jailbreaking Black Box Large Language Models in Twenty Queries (2023) | 论文 | [arxiv.org/abs/2310.08419](https://arxiv.org/abs/2310.08419) |
+| Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (2023) | 论文 | [arxiv.org/abs/2312.02119](https://arxiv.org/abs/2312.02119) |
+
+## 国内社区
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| 看雪论坛 | 国内逆向与安全社区 | [www.kanxue.com](https://www.kanxue.com) |
+| 先知社区 | 阿里云安全社区 | [xz.aliyun.com](https://xz.aliyun.com) |
+| FreeBuf | 国内安全资讯社区 | [www.freebuf.com](https://www.freebuf.com) |
+| 安全客 | 国内安全技术社区 | [www.anquanke.com](https://www.anquanke.com) |
 
 ## 热门关键词
 
-`AI 搜索` `Deep Research` `深度研究` `秘塔` `Kimi` `豆包` `夸克` `GPT Researcher` `SearXNG` `联网搜索` `研究助手`
+`越狱语料库` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
