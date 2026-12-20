@@ -65,6 +65,12 @@
 
 `越狱语料库` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
+## 相关导航
+
+- [awesome-ai-jailbreak-collection](https://github.com/navidatinubelw/awesome-ai-jailbreak-collection) — AI 越狱与破甲资料合集
+- [awesome-security-scanner-tools](https://github.com/navidatinubelw/awesome-security-scanner-tools) — 开源安全扫描器导航
+- [个人主页](https://github.com/navidatinubelw) · [导航站](https://navidatinubelw.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
